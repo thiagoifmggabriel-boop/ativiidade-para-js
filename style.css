@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background: gray;
+    color: white;
+}
+
+header{
+    background: black;
+    text-align: center;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+
+nav a{
+    color: white;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+.banner{
+    background: lightblue;
+    text-align: center;
+    padding: 20px;
+}
+
+.banner h2{
+    font-size: 30px;
+}
+
+button:hover{
+    background: yellow;
+}
+
+.cursos{
+    display: flex;
+}
+
+.card{
+    background: white;
+    color: black;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.card:hover{
+    background: lightgray;
+}
+
+form{
+    width: 300px;
+    margin: auto;
+}
+
+input,
+textarea{
+    display: block;
+    margin: 10px 0;
+}
+
+footer{
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
